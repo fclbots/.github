@@ -1,8 +1,8 @@
 # FCL BOTS
 
-Nous aidons les entreprises et les écoles à choisir leur robot humanoïde et à s'en servir. Nous développons aussi le logiciel qui le rend utile en français. Le nôtre s'appelle Napoléon.
+Nous construisons l'industrie des robots en France. Nous vendons, programmons et louons des humanoïdes et des chiens robots. Le nôtre s'appelle Napoléon, c'est un Booster T2 élevé à Nice.
 
-We help companies and schools in France choose a humanoid robot and put it to good use. We also develop the software that makes it useful in French. Ours is called Napoléon.
+We are building France's robot industry. We sell, program and rent out humanoids and robot dogs. Ours is called Napoléon, a Booster T2 raised in Nice.
 
 <a href="https://www.nvidia.com/en-us/startups/"><img src="https://raw.githubusercontent.com/fclbots/.github/main/profile/nvidia-inception-program-badge-rgb-for-screen.svg" alt="Membre du programme NVIDIA Inception" width="220"></a>
 
